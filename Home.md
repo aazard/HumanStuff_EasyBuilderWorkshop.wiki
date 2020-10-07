@@ -12,7 +12,7 @@ $# Welcome to the HumanStuff_EasyBuilderWorkshop wiki!
 
 * I tested on a: **"NEXBOX" T11 Mini-PC**
 
-* **Intel Z8300: 1.84GHz, 2GB DDR3 RAM, 32GB NAND SSD + 64GB Class 10 SD-Card, Intel HD5300 (iGPU shared memory, DX12)**. 
+* **Intel Z8300: 1.84GHz, 2GB DDR3 RAM, 32GB NAND SSD + 64GB Class 10 SD-Card, Intel HD5300 iGPU: shared memory**. 
 
 * **I"M RUNNING Windows 8.1 64bit ON IT**.
 

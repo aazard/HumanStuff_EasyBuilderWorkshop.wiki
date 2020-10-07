@@ -10,7 +10,11 @@ $# Welcome to the HumanStuff_EasyBuilderWorkshop wiki!
 
 ## Using a Celeron or Athlon, or OLDER CPU? No GPU? ON 2GB OF RAM? ONLY A 40GB HDD? NO PROBLEM! I'll explain it ALL!
 
-* I tested on a "NEXBOX" T11 Mini-PC Intel Atom Z8300 (1.84GHz, 4-core 64bit), 2GB DDR3 RAM, 32GB NAND Flash & 64GB Class 10 SD-Card, Intel HD 5300 (iGPU shared memory, FULL DirectX 11.2, PART 12). I"M RUNNING Windows 8.1 64bit ON IT. (Detailed below)
+* I tested on a:
+
+"NEXBOX" T11 Mini-PC Intel Z8300 (1.84GHz/4-core/64bit), 2GB DDR3 RAM, 32GB NAND Flash + 64GB Class 10 SD-Card, Intel HD5300 (iGPU shared memory, DX12). 
+
+* **I"M RUNNING Windows 8.1 64bit ON IT**.
 
 ***
 

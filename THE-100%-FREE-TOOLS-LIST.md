@@ -3,9 +3,12 @@
 
 ### I can match 95% of tools, listed below, with free online &quot;software as a service&quot; alternatives
 
-##   **WINDOWS 8.1:**  [here](https://www.microsoft.com/en-us/software-download/windows8ISO)URL: [https://www.microsoft.com/en-us/software-download/windows8ISO](https://www.microsoft.com/en-us/software-download/windows8ISO) NOT FREE, BUT 98% CHANCE YOU OWN A LEGAL &quot;KEY&quot; FROM THE PC YOU ARE USING RIGHT NOW TO PLAY KSP
+## **WINDOWS 8.1:**  [here](https://www.microsoft.com/en-us/software-download/windows8ISO)
+URL: [https://www.microsoft.com/en-us/software-download/windows8ISO](https://www.microsoft.com/en-us/software-download/windows8ISO) 
 
-**I know &quot;** _ **What do I mean?** _ **&quot;****.. it can do anything Win10 can (with MINOR tweaking) &amp; uses the least system resources of a 64bit Windows OS other than XP Pro64. Uses same drivers as windows 10.  ****Last &quot;no MS-spyware mega bundle&quot; Windows too**
+* NOT FREE, BUT 98% CHANCE YOU OWN A LEGAL &quot;KEY&quot; FROM THE PC YOU ARE USING RIGHT NOW TO PLAY KSP
+
+### I know &quot;**What do I mean?**... it can do anything Win10 can (with MINOR tweaking) &amp; uses the least system resources of a 64bit Windows OS other than XP Pro64. Uses same drivers as windows 10.  ****Last &quot;no MS-spyware mega bundle&quot; Windows too**
 
 - _**Your win7 upgrade, also a win8 &amp; win10 coa (&quot;licence key&quot;) or OTHER &quot;upgrade&quot; to Win10 is allowed for Windows 8.1 activation**_ **:** [see here](https://download.microsoft.com/download/6/8/9/68964284-864d-4a6d-aed9-f2c1f8f23e14/downgrade_rights.pdf)
 

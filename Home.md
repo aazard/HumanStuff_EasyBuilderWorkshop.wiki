@@ -1,4 +1,4 @@
-$# Welcome to the HumanStuff_EasyBuilderWorkshop wiki!
+# Welcome to the HumanStuff_EasyBuilderWorkshop wiki!
 
 ###
 

@@ -12,19 +12,23 @@ URL: [https://www.microsoft.com/en-us/software-download/windows8ISO](https://www
 
 - _**Your win7 upgrade, also a win8 &amp; win10 coa (&quot;licence key&quot;) or OTHER &quot;upgrade&quot; to Win10 is allowed for Windows 8.1 activation**_ **:** [see here](https://download.microsoft.com/download/6/8/9/68964284-864d-4a6d-aed9-f2c1f8f23e14/downgrade_rights.pdf)
 
-## **Paint.net:****   **_** GIMP has nothing on Paint.net NOW in v4.x,**_ This thing could be a 1 stop shop for 8 bit per channel work, all the way to mipmaps and encoding to DXT1 to DXT5, BC1, BC1a, BC3, BC3nm, BC6H\_SF, BC6H\_UF &amp; BC7, UNORM, sRGB &amp; Typeless
+## **Paint.net:** [here](https://www.getpaint.net/)
+**GIMP has nothing on Paint.net NOW in v4.x,**_ This thing could be a 1 stop shop for 8 bit per channel work, all the way to mipmaps and encoding to DXT1 to DXT5, BC1, BC1a, BC3, BC3nm, BC6H\_SF, BC6H\_UF &amp; BC7, UNORM, sRGB &amp; Typeless
 
 - **Gimps GIMP, like its a gimp!**  As a free raster editor due to &quot;xfc&quot;. _XFC is NOT a real image format!_ I wont go into it. It handles EVERYTHING 8 bit per channel and has &quot;a enhanced version&quot; &amp; massive plugins library. **HANDLES ANY 8 BIT PER CHANNEL FORMAT! OPTIMIZED! ENCODES TO dds, GENERATES MIPMAPS, HAS &quot;every tool under the sun plus&quot; FOR 8bpc**
 
-## **Kirita** : [here](https://krita.org/en/download/krita-desktop/) **DO NOT DOWNLOAD FROM MS STORE OR STEAM, DEV WEBSITE ONLY ** URL: [https://krita.org/en/download/krita-desktop/](https://krita.org/en/download/krita-desktop/)
+## **Kirita** : [here](https://krita.org/en/download/krita-desktop/) 
+**DO NOT DOWNLOAD FROM MS STORE OR STEAM, DEV WEBSITE ONLY ** URL: [https://krita.org/en/download/krita-desktop/](https://krita.org/en/download/krita-desktop/)
 
 - _ **BOW BEFORE ZO.... umm,** _ **The worlds greatest free raster image editor.** Handles 16 pit per channel. Paint.net has better plugins/features. **Handles EXR, ORA and other 16 bit per channel formats**
 
-## **Nvidia Stand Alone Texture Tool GUI** :[here](https://developer.nvidia.com/nvidia-texture-tools-exporter) URL: [https://developer.nvidia.com/nvidia-texture-tools-exporter](https://developer.nvidia.com/nvidia-texture-tools-exporter)
+## **Nvidia Stand Alone Texture Tool GUI**: [here](https://developer.nvidia.com/nvidia-texture-tools-exporter) 
+URL: [https://developer.nvidia.com/nvidia-texture-tools-exporter](https://developer.nvidia.com/nvidia-texture-tools-exporter)
 
 - THE BEST GUI DXT/BC ENCODER, HANDS DOWN! Easy, has a display, **QUALITY IS AWESOME!**
 
-## **MS Texcon GUI &amp; Command Line tool** : _ **GUI** _ [here](https://vvvv.org/contribution/texconvgui)URL: [https://vvvv.org/contribution/texconvgui](https://vvvv.org/contribution/texconvgui)
+## **MS Texcon GUI &amp; Command Line tool** : _ **GUI** _ [here](https://vvvv.org/contribution/texconvgui)
+URL: [https://vvvv.org/contribution/texconvgui](https://vvvv.org/contribution/texconvgui)
 
 - The **MOST up to date** DDS/DXT/BC encoder there is. I will explain its use in EASY DETAILS!  **MORE UP TO DATE, WITH: ** _ **Better Speed ** _ **AND ** _ **Quality than the, so called, almighty CRUNCH! Uses about 1mb less ram to boot!** _
 
@@ -111,20 +115,24 @@ _ **-sepalpha: Separates alpha channel for resize/mipmap generation. This implie
 
 ***
 
-## [UNITY ENHANCED CRUNCH:](/C:%5CUsers%5CPCX-001-R5-3600XT%5CDocuments%5CUNITY%20ENHANCED%20CRUNCH:) Hard to find &quot;newest version/branch&quot; URL: [https://github.com/Unity-Technologies/crunch/tree/unity](https://github.com/Unity-Technologies/crunch/tree/unity)
+## **UNITY ENHANCED CRUNCH:** [here](https://github.com/Unity-Technologies/crunch/tree/unity) 
+URL: [https://github.com/Unity-Technologies/crunch/tree/unity](https://github.com/Unity-Technologies/crunch/tree/unity)
+
 
 - _**WHEN &quot;LEAST RESOURCES USED BY TARGET&quot; (in our case the &quot;end user&quot; of the texture etc) TRUMPS QUALITY...NOTHING MATCHES THIS!**_
 
 
-## **&quot;VVVV&#39;s&quot; DDS Converter:****  **[here](https://vvvv.org/contribution/dds-converter)URL: [https://vvvv.org/contribution/dds-converter](https://vvvv.org/contribution/dds-converter)
+## **VVVV DDS Converter:**  [here](https://vvvv.org/contribution/dds-converter) 
+URL: [https://vvvv.org/contribution/dds-converter](https://vvvv.org/contribution/dds-converter)
 
 - Its the old &quot;DDS Converter 2.1&quot; updated!, Combined with MS tool **its good for BULK**
 
-## [**IrfanView64**](https://www.irfanview.com/64bit.htm)([full plugins](https://www.irfanview.com/plugins.htm#UpdatedPlugins)) &amp; [**XnView Classic**](https://www.xnview.com/en/xnview/)** (USE Extended)**, plus [**XnView MP**](https://www.xnview.com/en/xnviewmp/) (for plugins)
+## [**IrfanView64**](https://www.irfanview.com/64bit.htm)([full plugins](https://www.irfanview.com/plugins.htm#UpdatedPlugins)) &amp; [**XnView Classic**](https://www.xnview.com/en/xnview/) (USE Extended), plus [**XnView MP**](https://www.xnview.com/en/xnviewmp/) (for plugins)
 
 - These 2 (well 3) viewers can see ANYTHING! They have great tools tool. _But 99% only for viewing._
 
-## **XnConvert** _:_ [here](https://www.xnview.com/en/xnconvert/) URL: [https://www.xnview.com/en/xnconvert/](https://www.xnview.com/en/xnconvert/)
+## **XnConvert** _:_ [here](https://www.xnview.com/en/xnconvert/) 
+URL: [https://www.xnview.com/en/xnconvert/](https://www.xnview.com/en/xnconvert/)
 
 - **NOTHING** handles what this does_, as well. _**I tested this to make 1000 (all copies) DXT1-BC1 heads frpm webp files in SECONDS! (on a Ryzen 5 3600XT). It doesnt have options for DXT encoding, just auto BC1/BC1a, &amp; it doesnt do mipmapping, &amp; it &quot;pure CPU&quot;..But it auto detects alpha and uses DXT1a (BC1 with 1bit alpha)**
 
@@ -136,7 +144,7 @@ _ **-sepalpha: Separates alpha channel for resize/mipmap generation. This implie
 
 - The best combo for normals, with Paint.net&#39;s normal plugin, hands down
 
-# **MUST HAVE&#39;s for Easy of life:****  **
+# **MUST HAVE&#39;s for Easy of life**:
 
 ### If you need more 100% FREE Cloud storage, VPN, or Emails Message me, I can supply you with over 3TB free (**_ **requires 19+ Cloud providers, 4 on list will give you** _ _ **1.15TB EASY &amp; FREE** _**)
 
@@ -168,7 +176,7 @@ _ **-sepalpha: Separates alpha channel for resize/mipmap generation. This implie
 
 - The best defragger for Windows &amp; SSD&#39;s. Its also 100% free, like they did with page file &amp; ram, MS just stopped caring in the year 2000
 
-## [_ **DirectX** _](https://www.microsoft.com/en-ca/download/details.aspx?id=35) _ **&amp; Drivers** _:
+## **DirectX** [here](https://www.microsoft.com/en-ca/download/details.aspx?id=35) **& Drivers**:
 
 - I can not stress this enough. Update these OFTEN, from the website&#39;s of makers not Windows update. _ **&quot;Studio/Artist Driver packs&quot; are in fact better for artists..wow** _
 

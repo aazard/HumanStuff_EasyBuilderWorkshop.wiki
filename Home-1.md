@@ -10,8 +10,8 @@ scope of this guide. This is where using GOOGLE really comes in handy.
 Unless you already have an image editing application of choice, here's a few
 that I, in order of preference, recommend:
 
-1. **Paint.Net** (Note, I have primarily learned with Paint.Net myself so I
-    know how well it compares) **Link**: <http://www.getpaint.net/index.html>  
+1. **Paint.Net** **THE GREATEST 8 BIT PER CHANNEL EDITOR THERE IS**
+(Note, I have primarily learned with Paint.Net myself so I know how well it compares) **Link**: <http://www.getpaint.net/index.html>  
     
 
     -   **Pros**
@@ -40,38 +40,11 @@ that I, in order of preference, recommend:
 
         -   **NOT**, a 16 bit per channel image editor.
 
-***
-
-1. **Texconv** (Note, I have primarily learned with Texconv myself so I
-    know how well it compares) **Link**: <https://github.com/Microsoft/DirectXTex/wiki/Texconv>  
-    
-
-    -   **Pros**
-
-        -   **FREE!**
-
-        -   **Has a, 3rd party open source, GUI option!**
-
-        -   Lightweight.
-
-        -   Has support for many common file formats.[/color]
-
-        -   Has many users, meaning there's a lot of guides and tutorials for
-            it.
-
-          
-**Cons**
-
--   Closed source while free... This means, any advancements in the application
-    is at the whim of it's developers only and only when they have time to work
-    on it.
-
-    -   Doesn't have all the features of professional suites. Namely a preview display
-
 *** 
 
-1.  **Krita** (KDE's Image Manipulation Program) **Link**: <https://krita.org/en/download/krita-desktop/>  
+2.  **Krita** (KDE's Image Manipulation Program) **Link**: <https://krita.org/en/download/krita-desktop/>  **THE GREATEST 16 BIT PER CHANNEL EDITOR THERE IS**
     
+    - **Only download from the dev webite. _NOT_ MS Store or Stream**
 
     -   **Pros**
 
@@ -106,7 +79,92 @@ that I, in order of preference, recommend:
         -   IMHO, Kirta is needlessly complicated when you want to work with
             transparency and alpha channels, **ON 8 BIT PER CHANNEL IMAGES**.
 
+1. **Texconv** **THE GREATEST CMS LINE TIIL FOR DDS ENCODING/COMPRESSING THERE IS**
+(Note, I have primarily learned with Texconv myself so I know how well it compares) **Link**: <https://github.com/Microsoft/DirectXTex/wiki/Texconv>  
+    
+
+    -   **Pros**
+
+        -   **FREE!**
+
+        -   **Has a, 3rd party open source, GUI option!**
+
+        -   Lightweight.
+
+        -   Has support for many common file formats.[/color]
+
+        -   Has many users, meaning there's a lot of guides and tutorials for
+            it.
+
+          
+**Cons**
+
+-   Semi-Closed source while free... This means, any advancements in the application
+    is at the whim of it's developers only and only when they have time to work
+    on it.
+
+    -   Doesn't have all the features of professional suites. Namely a preview display
+
 ***
+
+3. **Nvidia Texture Tools Exporter - Stand Alone GUI** **THE GREATEST GUI LINE TOOL FOR DDS ENCODING/COMPRESSING THERE IS**
+(Note, I have primarily learned with Texconv myself so I know how well it compares) **Link**: <https://developer.nvidia.com/nvidia-texture-tools-exporter>  
+    
+
+    -   **Pros**
+
+        -   **FREE!**
+
+        -   **Has a GUI, with CMD options!**
+
+        -   **#1 in QUALITY, HANDS DOWN!**.
+
+        -   Has support for many common file formats.[/color]
+
+        -   Has many users, meaning there's a lot of guides and tutorials for
+            it.
+
+          
+**Cons**
+
+-   Semi-Closed source while free... This means, any advancements in the application
+    is at the whim of it's developers only and only when they have time to work
+    on it.
+
+    -   BC6H & BC7 are CPU only, but thas **what you want for quality, CPU _NOT_ GPU**!
+
+
+***
+
+1. **Texconv** **THE GREATEST CMD LINE TOOL FOR DDS ENCODING/COMPRESSING THERE IS**
+(Note, I have primarily learned with Texconv myself so I know how well it compares) **Link**: <https://github.com/Microsoft/DirectXTex/wiki/Texconv>  
+    
+
+    -   **Pros**
+
+        -   **FREE!**
+
+        -   **Has a, 3rd party open source, GUI option!** HERE **Link**: <https://vvvv.org/contribution/texconvgui>
+
+        -   Lightweight.
+
+        -   Has support for many common file formats. **INCLUDING EXR**! [/color]
+
+        -   Has many users, meaning there's a lot of guides and tutorials for
+            it.
+
+          
+**Cons**
+
+-   Closed source while free... This means, any advancements in the application
+    is at the whim of it's developers only and only when they have time to work
+    on it.
+
+    -   Doesn't have all the features of professional suites. Namely a preview display
+
+***
+
+
 
 1.  **Adobe Photoshop** (Note, Adobe also has a number of other image editing
     related applications) **Link**:
@@ -144,7 +202,7 @@ that I, in order of preference, recommend:
 
 ***
 
-1.  **GIMP** (GNU Image Manipulation Program) **Link**: <https://www.gimp.org/>  
+1.  **GIMP** (GNU Image Manipulation Program) **Link**: <https://www.gimp.org/>  **_PURE TRASH_**
     
 
     -   **Pros**
@@ -179,9 +237,8 @@ that I, in order of preference, recommend:
             Confusing, though this can be said about certain functions in
             professional suites too!
 
-        -   IMHO, GIMP is needlessly complicated when you want to work with
-            transparency and alpha channels.
-
+        -   IMHO, GIMP is needlessly complicated, & **SLOW**, when you want to work with
+            transparency and alpha channels, **ON 8 _OR_ 16 BIT PER CHANNEL IMAGES**.
 ***
 
 Note that there are countless other image editing applications out there as well

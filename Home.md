@@ -8,7 +8,7 @@
 
 ***
 
-### **Use a Celeron or Athlon, (_or OLDER_)? No GPU? ON 2GB OF RAM? A 40GB HDD? NO PROBLEM! I'll explain it ALL!**
+### **Use a Celeron or Athlon (_or OLDER_)? No GPU? 2GB OF RAM? A 40GB HDD? NO PROBLEM! I'll explain it ALL!**
 
 * I tested on a: **"NEXBOX" T11 Mini-PC**
 

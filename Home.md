@@ -2,13 +2,13 @@
 
 ###
 
-## MAKE A CUSTOM "HEAD" & "SUIT" SET(s) ON DAY 1! ANY "ERA"! "BACKPACKS" "PARACHUTES" & "SKYBOXES" TOO!
+### **MAKE A CUSTOM "HEAD" & "SUIT" SET(s) ON DAY 1! ANY "ERA"! "BACKPACKS" "PARACHUTES" & "SKYBOXES" TOO!**
 
 * Presenting your work, MADE EASY! Image Hosting, Streaming, Video Editing & Production. Every tool, Every "How Too" 100% FREE
 
 ***
 
-## Using a Celeron or Athlon, or OLDER CPU? No GPU? ON 2GB OF RAM? ONLY A 40GB HDD? NO PROBLEM! I'll explain it ALL!
+### **Using a Celeron or Athlon, or OLDER CPU? No GPU? ON 2GB OF RAM? ONLY A 40GB HDD? NO PROBLEM! I'll explain it ALL!**
 
 * I tested on a: **"NEXBOX" T11 Mini-PC**
 

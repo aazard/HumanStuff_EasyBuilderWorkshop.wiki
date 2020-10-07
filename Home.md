@@ -2,7 +2,7 @@
 
 ###
 
-### **MAKE A CUSTOM "HEAD" & "SUIT" SET(s) ON DAY 1! ANY "ERA"! "BACKPACKS" "PARACHUTES" & "SKYBOXES" TOO!**
+### **MAKE A CUSTOM HEAD & SUIT SET ON DAY 1! ANY _ERA_! _BACKPACKS PARACHUTES & SKYBOXES_ TOO!**
 
 * Presenting your work, MADE EASY! Image Hosting, Streaming, Video Editing & Production. Every tool, Every "How Too" 100% FREE
 
